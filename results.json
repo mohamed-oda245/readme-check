@@ -1,0 +1,299 @@
+{
+  "at": "2026-12-19T08:33:34.388Z",
+  "passed": 13,
+  "total": 14,
+  "results": [
+    {
+      "name": "mohamed-oda245/crop-plan-optimiser",
+      "claim": "13 checks",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "pip install -q -r requirements.txt",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "python -m unittest discover -s tests -t .",
+          "ok": true,
+          "tail": ""
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/baton",
+      "claim": "27 unit tests",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm install --silent",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm test",
+          "ok": true,
+          "tail": "# todo 0 | # duration_ms 152.211434"
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/clinic-whatsapp-assistant",
+      "claim": "75 conversations, 8 webhook checks",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm test",
+          "ok": true,
+          "tail": " | webhook: 8 pass, 0 fail, 8 total"
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/lane-intent",
+      "claim": "67 checks",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "python3 -m tests.test_all",
+          "ok": true,
+          "tail": "67 checks passed, 0 failed"
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/arabizi-intent-classifier",
+      "claim": "10 tests",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "python -m unittest discover -s tests -t tests",
+          "ok": true,
+          "tail": ""
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/clinic-rag-pipeline",
+      "claim": "13 tests",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "python -m unittest discover -s tests",
+          "ok": true,
+          "tail": ""
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/realestate-reco",
+      "claim": "38 checks",
+      "ok": false,
+      "failed": "python3 -m tests.test_all",
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "python3 -m tests.test_all",
+          "ok": false,
+          "tail": "    s = {lid: float(u @ items[idx[lid]].T) for lid in cands} |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ | TypeError: only 0-dimensional arrays can be converted to Python scalars"
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/clinic-voice-receptionist",
+      "claim": "21 calls, 86 turns",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm install --silent",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm test",
+          "ok": true,
+          "tail": " | api smoke test passed"
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/n8n-automation-workflows",
+      "claim": "11 checks",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm test",
+          "ok": true,
+          "tail": "ok  digest: per-channel KPIs are computed from sums | 11 passed"
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/review-request-feedback-router",
+      "claim": "14 checks",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm install --silent",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm test",
+          "ok": true,
+          "tail": " | 14 checks passed"
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/rag-retrieval-baseline",
+      "claim": "5 tests, recall@3 1.0",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "pip install -q -e .[dev]",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "pytest -q",
+          "ok": true,
+          "tail": ".....                                                                    [100%] | 5 passed in 0.01s"
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/ad-performance-reporting-pipeline",
+      "claim": "6 tests",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "pip install -q -e .[dev]",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "pytest -q",
+          "ok": true,
+          "tail": "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 6 passed, 2520 warnings in 1.51s"
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/shiftrelay",
+      "claim": "17 tests",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm install --silent",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm test",
+          "ok": true,
+          "tail": "# todo 0 | # duration_ms 276.345431"
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/the5vs-lane-demos",
+      "claim": "1079 conversation checks",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm install --silent",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "npm test",
+          "ok": true,
+          "tail": "354 checks passed, 0 failed | Business demos: binous-gym, hesham-rabea"
+        }
+      ]
+    }
+  ]
+}
