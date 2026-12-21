@@ -1,8 +1,11 @@
 name: README check
 
+# Daily rather than weekly: a scheduled run can be delayed or skipped, and a daily
+# run costs nothing on a public repo while a missed day shows up the next morning.
+
 on:
   schedule:
-    - cron: '0 6 * * 1'
+    - cron: '0 6 * * *'
   workflow_dispatch:
 
 permissions:
