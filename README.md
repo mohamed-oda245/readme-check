@@ -38,5 +38,6 @@ node check.mjs mohamed-oda245/baton     # one repo
 - Each command is killed after 15 minutes.
 - Repos that need a secret or a paid key are not in the list, because a stranger cannot run them either.
 
-The workflow is `.github/workflows/weekly.yml`: Mondays at 06:00 UTC, and on demand. It commits the new
-results back to this repo.
+The workflow is `.github/workflows/weekly.yml`: every day at 06:00 UTC, and on demand. It commits the
+new results back to this repo. Daily rather than weekly because a scheduled run can be delayed or
+skipped, and a missed day should show up the next morning.
