@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-23T13:05:51.452Z",
-  "passed": 13,
+  "at": "2026-12-24T13:02:43.197Z",
+  "passed": 14,
   "total": 14,
   "results": [
     {
@@ -45,7 +45,7 @@
         {
           "command": "npm test",
           "ok": true,
-          "tail": "# todo 0 | # duration_ms 147.820722"
+          "tail": "# todo 0 | # duration_ms 130.194489"
         }
       ]
     },
@@ -106,8 +106,8 @@
     {
       "name": "mohamed-oda245/clinic-rag-pipeline",
       "claim": "13 tests",
-      "ok": false,
-      "failed": "python -m unittest discover -s tests",
+      "ok": true,
+      "failed": null,
       "steps": [
         {
           "command": "git clone",
@@ -116,8 +116,8 @@
         },
         {
           "command": "python -m unittest discover -s tests",
-          "ok": false,
-          "tail": "Ran 14 tests in 0.070s |  | FAILED (errors=1)"
+          "ok": true,
+          "tail": ""
         }
       ]
     },
@@ -222,7 +222,7 @@
         {
           "command": "pytest -q",
           "ok": true,
-          "tail": ".....                                                                    [100%] | 5 passed in 0.02s"
+          "tail": ".....                                                                    [100%] | 5 passed in 0.01s"
         }
       ]
     },
@@ -245,7 +245,7 @@
         {
           "command": "pytest -q",
           "ok": true,
-          "tail": "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 7 passed, 3600 warnings in 2.42s"
+          "tail": "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 7 passed, 3600 warnings in 1.49s"
         }
       ]
     },
@@ -268,7 +268,7 @@
         {
           "command": "npm test",
           "ok": true,
-          "tail": "# todo 0 | # duration_ms 313.396754"
+          "tail": "# todo 0 | # duration_ms 245.974585"
         }
       ]
     },
