@@ -4,7 +4,7 @@
   {"name": "mohamed-oda245/clinic-whatsapp-assistant", "claim": "75 conversations, 8 webhook checks", "steps": ["npm test"]},
   {"name": "mohamed-oda245/lane-intent", "claim": "67 checks", "steps": ["python3 -m tests.test_all"]},
   {"name": "mohamed-oda245/arabizi-intent-classifier", "claim": "10 tests", "steps": ["python -m unittest discover -s tests -t tests"]},
-  {"name": "mohamed-oda245/clinic-rag-pipeline", "claim": "13 tests", "steps": ["python -m unittest discover -s tests"]},
+  {"name": "mohamed-oda245/clinic-rag-pipeline", "claim": "16 tests", "steps": ["python -m unittest discover -s tests"]},
   {"name": "mohamed-oda245/realestate-reco", "claim": "38 checks", "steps": ["python3 -m tests.test_all"]},
   {"name": "mohamed-oda245/clinic-voice-receptionist", "claim": "21 calls, 86 turns", "steps": ["npm install --silent", "npm test"]},
   {"name": "mohamed-oda245/n8n-automation-workflows", "claim": "11 checks", "steps": ["npm test"]},
