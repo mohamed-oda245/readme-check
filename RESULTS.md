@@ -1,6 +1,6 @@
 # README check
 
-Ran on 2026-12-24: 14 of 14 repos ran the exact command their README gives a stranger and it succeeded.
+Ran on 2026-12-25: 14 of 14 repos ran the exact command their README gives a stranger and it succeeded.
 
 | repo | README claim | result |
 | --- | --- | --- |
@@ -9,7 +9,7 @@ Ran on 2026-12-24: 14 of 14 repos ran the exact command their README gives a str
 | mohamed-oda245/clinic-whatsapp-assistant | 75 conversations, 8 webhook checks | pass |
 | mohamed-oda245/lane-intent | 67 checks | pass |
 | mohamed-oda245/arabizi-intent-classifier | 10 tests | pass |
-| mohamed-oda245/clinic-rag-pipeline | 13 tests | pass |
+| mohamed-oda245/clinic-rag-pipeline | 16 tests | pass |
 | mohamed-oda245/realestate-reco | 38 checks | pass |
 | mohamed-oda245/clinic-voice-receptionist | 21 calls, 86 turns | pass |
 | mohamed-oda245/n8n-automation-workflows | 11 checks | pass |

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T13:02:43.197Z",
+  "at": "2026-12-25T12:55:38.982Z",
   "passed": 14,
   "total": 14,
   "results": [
@@ -45,7 +45,7 @@
         {
           "command": "npm test",
           "ok": true,
-          "tail": "# todo 0 | # duration_ms 130.194489"
+          "tail": "# todo 0 | # duration_ms 96.77298"
         }
       ]
     },
@@ -105,7 +105,7 @@
     },
     {
       "name": "mohamed-oda245/clinic-rag-pipeline",
-      "claim": "13 tests",
+      "claim": "16 tests",
       "ok": true,
       "failed": null,
       "steps": [
@@ -245,7 +245,7 @@
         {
           "command": "pytest -q",
           "ok": true,
-          "tail": "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 7 passed, 3600 warnings in 1.49s"
+          "tail": "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 7 passed, 3600 warnings in 2.96s"
         }
       ]
     },
@@ -268,7 +268,7 @@
         {
           "command": "npm test",
           "ok": true,
-          "tail": "# todo 0 | # duration_ms 245.974585"
+          "tail": "# todo 0 | # duration_ms 190.308908"
         }
       ]
     },
