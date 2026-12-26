@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-25T12:55:38.982Z",
-  "passed": 14,
-  "total": 14,
+  "at": "2026-12-26T12:15:05.009Z",
+  "passed": 15,
+  "total": 15,
   "results": [
     {
       "name": "mohamed-oda245/crop-plan-optimiser",
@@ -45,7 +45,7 @@
         {
           "command": "npm test",
           "ok": true,
-          "tail": "# todo 0 | # duration_ms 96.77298"
+          "tail": "# todo 0 | # duration_ms 155.99909"
         }
       ]
     },
@@ -245,7 +245,7 @@
         {
           "command": "pytest -q",
           "ok": true,
-          "tail": "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 7 passed, 3600 warnings in 2.96s"
+          "tail": "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 7 passed, 3600 warnings in 1.69s"
         }
       ]
     },
@@ -268,7 +268,7 @@
         {
           "command": "npm test",
           "ok": true,
-          "tail": "# todo 0 | # duration_ms 190.308908"
+          "tail": "# todo 0 | # duration_ms 270.517947"
         }
       ]
     },
@@ -292,6 +292,24 @@
           "command": "npm test",
           "ok": true,
           "tail": "354 checks passed, 0 failed | Business demos: binous-gym, hesham-rabea"
+        }
+      ]
+    },
+    {
+      "name": "mohamed-oda245/voice-estimate",
+      "claim": "17 tests",
+      "ok": true,
+      "failed": null,
+      "steps": [
+        {
+          "command": "git clone",
+          "ok": true,
+          "tail": ""
+        },
+        {
+          "command": "python3 -m unittest test_parser -v",
+          "ok": true,
+          "tail": ""
         }
       ]
     }

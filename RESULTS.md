@@ -1,6 +1,6 @@
 # README check
 
-Ran on 2026-12-25: 14 of 14 repos ran the exact command their README gives a stranger and it succeeded.
+Ran on 2026-12-26: 15 of 15 repos ran the exact command their README gives a stranger and it succeeded.
 
 | repo | README claim | result |
 | --- | --- | --- |
@@ -18,3 +18,4 @@ Ran on 2026-12-25: 14 of 14 repos ran the exact command their README gives a str
 | mohamed-oda245/ad-performance-reporting-pipeline | 6 tests | pass |
 | mohamed-oda245/shiftrelay | 17 tests | pass |
 | mohamed-oda245/the5vs-lane-demos | 1079 conversation checks | pass |
+| mohamed-oda245/voice-estimate | 17 tests | pass |
