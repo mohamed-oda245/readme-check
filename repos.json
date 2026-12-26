@@ -12,5 +12,6 @@
   {"name": "mohamed-oda245/rag-retrieval-baseline", "claim": "5 tests, recall@3 1.0", "steps": ["pip install -q -e .[dev]", "pytest -q"]},
   {"name": "mohamed-oda245/ad-performance-reporting-pipeline", "claim": "6 tests", "steps": ["pip install -q -e .[dev]", "pytest -q"]},
   {"name": "mohamed-oda245/shiftrelay", "claim": "17 tests", "steps": ["npm install --silent", "npm test"]},
-  {"name": "mohamed-oda245/the5vs-lane-demos", "claim": "1079 conversation checks", "steps": ["npm install --silent", "npm test"]}
+  {"name": "mohamed-oda245/the5vs-lane-demos", "claim": "1079 conversation checks", "steps": ["npm install --silent", "npm test"]},
+  {"name": "mohamed-oda245/voice-estimate", "claim": "17 tests", "steps": ["python3 -m unittest test_parser -v"]}
 ]
