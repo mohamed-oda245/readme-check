@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T12:28:39.640Z",
+  "at": "2026-12-28T15:18:46.168Z",
   "passed": 15,
   "total": 15,
   "results": [
@@ -45,7 +45,7 @@
         {
           "command": "npm test",
           "ok": true,
-          "tail": "# todo 0 | # duration_ms 92.010618"
+          "tail": "# todo 0 | # duration_ms 126.019053"
         }
       ]
     },
@@ -245,7 +245,7 @@
         {
           "command": "pytest -q",
           "ok": true,
-          "tail": "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 7 passed, 3600 warnings in 1.18s"
+          "tail": "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html | 7 passed, 3600 warnings in 1.45s"
         }
       ]
     },
@@ -268,7 +268,7 @@
         {
           "command": "npm test",
           "ok": true,
-          "tail": "# todo 0 | # duration_ms 164.676997"
+          "tail": "# todo 0 | # duration_ms 244.362791"
         }
       ]
     },
